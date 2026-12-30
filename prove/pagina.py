@@ -33,5 +33,10 @@ with sync_playwright() as p:
         assert prezzo()==(atteso(v,risparmi,INF,spesa,spese) if dentro else atteso(v,risparmi,spesa,INF)),(risparmi,spesa,dentro,prezzo())
     for w in(360,1280):
         g.set_viewport_size({'width':w,'height':800});assert g.evaluate('document.documentElement.scrollWidth')<=w
+    TOSCANA='AR FI GR LI LU MS PI PO PT SI'.split();D=json.loads((DOCS/'prezzi.json').read_text('utf-8'))
+    g.reload();g.wait_for_selector('#terra:not([hidden])');assert g.input_value('#comune')=='Firenze' and 'a Firenze' in g.inner_text('#sotto'),g.inner_text('#sotto')
+    assert g.locator('#province button').count()==10 and f"su {sum(c[1] in TOSCANA for c in D['comuni'])}" in g.inner_text('#t-terra')
+    for r in g.locator('#regione option').all_inner_texts():
+        g.select_option('#regione',r);assert r in g.inner_text('#titolo'),r
     assert not errori,errori
 print('pagina a posto')

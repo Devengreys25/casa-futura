@@ -1,6 +1,6 @@
 # Casa Futura
 
-**Che casa puoi permetterti, e quanto costa tenerla.**
+**Che casa puoi permetterti in Toscana, e quanto costa tenerla.**
 
 Apri il sito: **[devengreys25.github.io/casa-futura](https://devengreys25.github.io/casa-futura/)**
 
@@ -8,6 +8,8 @@ Si parte in due modi:
 
 - **dallo stipendio**: quanto guadagni, quanto hai da parte e dove cerchi casa, da solo o in coppia;
 - **dalla spesa**: il budget iniziale e quanto vuoi pagare al mese, con o senza manutenzione e spese di casa.
+
+Si apre sulla **Toscana**: 10 province e 273 Comuni, con quanti sono alla tua portata in ogni provincia. Dal menu si può passare a un'altra regione.
 
 La pagina risponde con un prezzo, i metri che ci compri in quel Comune, la rata e le spese di ogni mese. Poi, se vuoi, apri il resto: le zone alla tua portata, quanto ti manca, quanto costano i lavori, cosa aiuta di più e cosa chiedere in banca.
 

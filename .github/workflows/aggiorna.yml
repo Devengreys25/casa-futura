@@ -1,0 +1,27 @@
+name: Aggiorna tassi e prezzi
+# Ogni lunedì. I tassi escono una volta al mese, i prezzi due volte l'anno: se non c'è niente di nuovo non cambia niente.
+on:
+  schedule: [{ cron: "23 6 * * 1" }]
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: aggiorna }
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 prove/prova_aggiorna.py
+      - id: dati
+        continue-on-error: true
+        run: python3 scripts/aggiorna.py
+      - name: Salva quello che è cambiato
+        run: |
+          git diff --quiet docs && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Dati aggiornati" docs/tassi.json docs/prezzi.json
+          git push
+      - name: Avvisa se qualcosa non ha funzionato
+        if: steps.dati.outcome == 'failure'
+        run: exit 1

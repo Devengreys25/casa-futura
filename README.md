@@ -6,7 +6,7 @@ Apri il sito: **[devengreys25.github.io/casa-futura](https://devengreys25.github
 
 Scrivi quanto guadagni (netto al mese oppure RAL), il budget iniziale, i metri che vorresti e dove cerchi casa. Se preferisci, invece dello stipendio scrivi quanto vuoi spendere al mese, con o senza manutenzione.
 
-La pagina ti propone **tre case**: dove cerchi tu, la più vicina in cui ci stanno i tuoi metri e la più economica entro 40 km. Per ognuna vedi il prezzo, i soldi che servono subito, la spesa di ogni mese e quanto ti resta. Non sono annunci: sono metri per prezzo medio ufficiale del Comune.
+La pagina ti propone **tre case**: dove cerchi tu, la più vicina in cui ci stanno i tuoi metri e la più economica entro 40 km. Per ognuna vedi il prezzo, i soldi che servono subito, la spesa di ogni mese e quanto ti resta. Non sono annunci: sono metri per prezzo medio ufficiale del Comune. Un pulsante apre su idealista gli annunci veri di quel Comune, già filtrati per prezzo e metri.
 
 Si apre sulla **Toscana**: 10 province e 273 Comuni, con quanti sono alla tua portata in ogni provincia. Dal menu si può passare a un'altra regione.
 

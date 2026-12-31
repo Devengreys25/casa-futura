@@ -4,14 +4,13 @@
 
 Apri il sito: **[devengreys25.github.io/casa-futura](https://devengreys25.github.io/casa-futura/)**
 
-Si parte in due modi:
+Scrivi quanto guadagni (netto al mese oppure RAL), il budget iniziale, i metri che vorresti e dove cerchi casa. Se preferisci, invece dello stipendio scrivi quanto vuoi spendere al mese, con o senza manutenzione.
 
-- **dallo stipendio**: quanto guadagni, quanto hai da parte e dove cerchi casa, da solo o in coppia;
-- **dalla spesa**: il budget iniziale e quanto vuoi pagare al mese, con o senza manutenzione e spese di casa.
+La pagina ti propone **tre case**: dove cerchi tu, la più vicina in cui ci stanno i tuoi metri e la più economica entro 40 km. Per ognuna vedi il prezzo, i soldi che servono subito, la spesa di ogni mese e quanto ti resta. Non sono annunci: sono metri per prezzo medio ufficiale del Comune.
 
 Si apre sulla **Toscana**: 10 province e 273 Comuni, con quanti sono alla tua portata in ogni provincia. Dal menu si può passare a un'altra regione.
 
-La pagina risponde con un prezzo, i metri che ci compri in quel Comune, la rata e le spese di ogni mese. Poi, se vuoi, apri il resto: le zone alla tua portata, quanto ti manca, quanto costano i lavori, cosa aiuta di più e cosa chiedere in banca.
+Più sotto, se vuoi, ci sono le zone, i lavori, cosa aiuta di più e cosa chiedere in banca.
 
 > **Stato: prototipo.** È una stima per orientarsi, non una consulenza e non una promessa della banca.
 
@@ -28,7 +27,7 @@ Restano nella pagina: non vengono inviati né salvati da nessuna parte. La pagin
 
 Ogni lunedì GitHub controlla se c'è qualcosa di nuovo e aggiorna i file da solo. Se un dato manca o sembra sbagliato, resta quello di prima e arriva un avviso.
 
-I nomi dei Comuni vengono anche da [dati-secondlife](https://github.com/xbeat/dati-secondlife) e [comuni-json](https://github.com/matteocontrini/comuni-json). Le altre fonti, con le ipotesi del conto, sono in fondo alla pagina, sotto «Come faccio i conti».
+La posizione dei Comuni viene da [GeoNames](https://www.geonames.org/), CC BY 4.0. I nomi dei Comuni vengono anche da [dati-secondlife](https://github.com/xbeat/dati-secondlife) e [comuni-json](https://github.com/matteocontrini/comuni-json). Le altre fonti, con le ipotesi del conto, sono in fondo alla pagina, sotto «Come faccio i conti».
 
 ## Per chi ci lavora
 
@@ -46,6 +45,7 @@ python3 scripts/aggiorna.py         # aggiorna tassi e prezzi adesso
 - Prima casa, comprata da un privato, con mutuo a tasso fisso.
 - I prezzi sono valori di massima per zona, non la stima di una casa precisa.
 - Bollette, notaio e lavori sono medie: ogni voce si può correggere.
+- Dalla RAL al netto è una stima con le regole Irpef 2027, senza figli, premi o altri bonus.
 - Le regole sui mutui e sui bonus sono state controllate il 30 dicembre 2026 e vanno ricontrollate a mano.
 
 Scritto in gran parte con l'AI. Codice con licenza [MIT](LICENSE). Carattere [Gabarito](https://github.com/naipefoundry/gabarito), [OFL 1.1](docs/LICENZA-gabarito.txt).

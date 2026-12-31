@@ -31,7 +31,7 @@ h1{font-size:clamp(38px,4.6vw,56px);line-height:1;font-weight:800;letter-spacing
 .tre{display:grid;gap:12px;grid-template-columns:1fr 1fr;max-width:460px}.tre>div{position:relative}.tre label{display:block;font-weight:500;margin-bottom:4px}.luogo{grid-column:1/-1}
 .tre input{height:58px;font-size:25px;border:0;background:#fff8ea;color:#143d2b}.eu{position:relative}.eu::after{content:"€";position:absolute;right:16px;top:0;line-height:58px;font-size:22px;font-weight:600;color:#55695e;pointer-events:none}
 .tre .casella .spunta{margin:0;min-height:44px;font-size:17px;line-height:1.25}.tre .casella input{width:26px;height:26px;border-radius:7px;accent-color:#f28a2e}.tre input::placeholder{color:#55695e;font-weight:500;opacity:1}#lista{position:absolute;z-index:5;left:0;right:0;top:100%;background:#fff8ea;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px #0006}#lista button{display:block;width:100%;text-align:left;padding:8px 16px;border-radius:0;background:none;color:#143d2b;font-weight:500}#lista button:hover,#lista button:focus{background:#ffe3a1}
-#stato{color:#cfe5d6;margin-top:10px}
+#stato,#da-ral{color:#cfe5d6;margin-top:10px}#da-ral{color:#fff8ea;font-size:17px}#c-comune.meta{grid-column:auto}.eu.mq::after{content:"m²"}.et{display:block;font-weight:500;margin-bottom:4px}.tre label,.et,#modo{height:27px;line-height:27px;white-space:nowrap}.tre #modo{display:block;width:100%;margin:0 0 4px -4px;padding:0;border:0;border-radius:6px;background:none;color:#fff8ea;font-size:18px;font-weight:600;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}#modo option{color:#143d2b;background:#fff8ea}.tre .casella label,#c-spese label{height:auto;white-space:normal}
 #pianta{display:block;width:100%;max-width:480px;margin:auto}
 .dico{text-align:center;position:relative;margin-top:-34px}.pillola{display:inline-block;background:#fff8ea;color:#143d2b;border-radius:22px;box-shadow:0 0 0 5px var(--verde);padding:9px 26px 11px;line-height:1.1}.pillola span{font-size:17px;font-weight:500}.pillola b{display:block;font-size:clamp(42px,5vw,56px);font-weight:800;letter-spacing:-.02em;line-height:1}
 #sotto{font-size:20px;font-weight:600;margin:12px auto 0;max-width:34ch;line-height:1.3}
@@ -40,6 +40,11 @@ h1{font-size:clamp(38px,4.6vw,56px);line-height:1;font-weight:800;letter-spacing
 main{padding:30px max(4.4vw,18px) 70px}
 .piu{margin-bottom:26px}.piu>summary{display:inline-flex;align-items:center;min-height:52px;padding:8px 22px;border-radius:14px;background:light-dark(#fbe7bd,#2b4336);font-weight:600;list-style:none}.piu>summary::-webkit-details-marker,.cosa>summary::-webkit-details-marker{display:none}.piu>div{padding:22px 0 6px}
 .strade{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));max-width:600px}.strade button,.liv button,.vicini button{background:var(--card);color:var(--ink);border:2px solid var(--line);padding:11px 16px;text-align:left;line-height:1.25}.strade b{display:block;font-size:24px}.strade button[aria-pressed=true],.liv button[aria-pressed=true]{border-color:var(--link);box-shadow:inset 0 0 0 2px var(--link)}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.05;font-weight:800;letter-spacing:-.015em;margin:0 0 18px;text-wrap:balance}
+#case{margin-bottom:30px}.tris{display:grid;gap:12px}@media(min-width:820px){.tris{grid-template-columns:repeat(var(--n,3),1fr)}}
+.tris button{background:var(--card);color:var(--ink);border:3px solid transparent;border-radius:20px;padding:18px 20px;text-align:left;display:grid;gap:3px;align-content:start;font-weight:500}.tris button[aria-pressed=true]{border-color:var(--link)}
+.tris em{font-style:normal;color:var(--soft);font-size:16px}.tris strong{font-size:22px;line-height:1.15;font-weight:700;overflow-wrap:anywhere}.tris .pr{font-size:36px;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:6px 0 8px}.tris .ri{display:flex;justify-content:space-between;gap:10px;font-size:17px;padding:5px 0;border-top:1px solid var(--line)}.tris .ri b{font-weight:700;white-space:nowrap}
+.conto{order:var(--o);background:var(--card);border-radius:20px;padding:22px 22px 24px;display:grid;gap:26px 56px}@media(min-width:820px){.conto{order:9;grid-column:1/-1;grid-template-columns:1fr 1fr;padding:26px 30px 28px}}.conto h3{margin:0 0 6px;font-size:22px}.conto h3 b{float:right}.conto .fine{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}.conto .fine button{background:var(--verde);color:#fff8ea;padding:0 22px}.conto .fine p{flex:1 1 300px}
 .cosa{background:var(--card);border-radius:20px;margin-bottom:12px}.cosa>summary{display:flex;align-items:center;gap:16px;padding:16px 20px;list-style:none;font-size:clamp(19px,2.1vw,24px);font-weight:600;line-height:1.2;border-radius:20px}.cosa>summary::after{content:"";width:11px;height:11px;border:solid var(--soft);border-width:0 3px 3px 0;transform:rotate(45deg);margin:-5px 6px 0 auto;flex:none}.cosa[open]>summary::after{transform:rotate(225deg);margin-top:5px}
 .ico{width:46px;height:46px;flex:none}.corpo{padding:4px 20px 26px}@media(min-width:700px){.corpo{padding-left:82px}}.corpo>*{max-width:760px}
 .riga{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;padding:9px 0}.riga span{overflow-wrap:anywhere}.riga b{font-weight:600;font-variant-numeric:tabular-nums}.riga small{grid-column:1/-1}.riga i{grid-column:1/-1;height:14px;border-radius:7px;background:var(--line);overflow:hidden}.riga i::before{content:"";display:block;height:100%;width:var(--w);border-radius:7px;background:var(--c,var(--barra));transition:width .3s}
@@ -60,21 +65,20 @@ main{padding:30px max(4.4vw,18px) 70px}
   <div class="apre">
     <div>
       <h1 id="titolo">Che casa puoi permetterti in Toscana?</h1>
-      <div class="chi modo" role="group" aria-label="Da dove parti"><button id="m-stip" type="button" aria-pressed="true">Parto dallo stipendio</button><button id="m-spesa" type="button" aria-pressed="false">Parto dalla spesa</button></div>
       <div class="chi" role="group" aria-label="Chi compra"><button id="solo" type="button" aria-pressed="true">Da solo</button><button id="coppia" type="button" aria-pressed="false">In coppia</button></div>
       <div class="tre">
-        <div data-stip><label for="netto" id="l-netto">Guadagno al mese</label><div class="eu"><input id="netto" type="number" inputmode="numeric" min="0" step="50" value="1500"></div></div>
-        <div data-due hidden><label for="netto2">L'altra persona</label><div class="eu"><input id="netto2" type="number" inputmode="numeric" min="0" step="50" value="1400"></div></div>
-        <div id="c-risp"><label for="risparmi" id="l-risparmi">Ho da parte</label><div class="eu"><input id="risparmi" type="number" inputmode="numeric" min="0" step="500" value="30000"></div></div>
-        <div data-spesa hidden><label for="spesa" id="l-spesa">Spesa al mese</label><div class="eu"><input id="spesa" type="number" inputmode="numeric" min="0" step="50" value="700"></div></div>
+        <div><select id="modo" aria-label="Da dove parti"><option value="netto">Netto al mese</option><option value="ral">RAL, lorda l'anno</option><option value="spesa">Spesa al mese</option></select><div class="eu" data-m="netto"><input id="netto" aria-label="Guadagno netto al mese" type="number" inputmode="numeric" min="0" step="50" value="1500"></div><div class="eu" data-m="ral" hidden><input id="ral" aria-label="RAL, lorda all'anno" type="number" inputmode="numeric" min="0" step="500" value="25000"></div><div class="eu" data-m="spesa" hidden><input id="spesa" aria-label="Spesa al mese" type="number" inputmode="numeric" min="0" step="50" value="700"></div></div>
+        <div data-due hidden><span class="et">L'altra persona</span><div class="eu" data-m="netto"><input id="netto2" aria-label="Netto al mese dell'altra persona" type="number" inputmode="numeric" min="0" step="50" value="1400"></div><div class="eu" data-m="ral" hidden><input id="ral2" aria-label="RAL dell'altra persona" type="number" inputmode="numeric" min="0" step="500" value="23000"></div></div>
+        <div id="c-risp"><label for="risparmi" id="l-risparmi">Budget iniziale</label><div class="eu"><input id="risparmi" type="number" inputmode="numeric" min="0" step="500" value="30000"></div></div>
         <div data-spesa hidden class="luogo casella"><label class="spunta" for="incluse"><input id="incluse" type="checkbox">Dentro ci metto anche manutenzione e spese di casa</label></div>
         <div id="c-spese" hidden class="luogo"><label for="spese">Manutenzione e spese al mese, se le sai</label><div class="eu"><input id="spese" type="number" inputmode="numeric" min="0" step="10" placeholder="Le stimo io"></div></div>
-        <div class="luogo"><label for="comune" id="l-comune">Cerco casa a</label><input id="comune" type="text" autocomplete="off" spellcheck="false" placeholder="Comune" value="Firenze"><div id="lista" hidden></div></div>
+        <div><label for="mq">Metri che vorresti</label><div class="eu mq"><input id="mq" type="number" inputmode="numeric" min="10" step="5" value="55"></div></div>
+        <div class="luogo" id="c-comune"><label for="comune" id="l-comune">Cerco casa a</label><input id="comune" type="text" autocomplete="off" spellcheck="false" placeholder="Comune" value="Firenze"><div id="lista" hidden></div></div>
       </div>
-      <small id="stato" role="status">Carico i prezzi dei Comuni.</small>
+      <small id="da-ral" hidden></small><small id="stato" role="status">Carico i prezzi dei Comuni.</small>
     </div>
     <div>
-      <svg id="pianta" viewBox="0 0 480 330" role="img" aria-label="La casa che puoi raggiungere, con mutuo e spese al mese"></svg>
+      <svg id="pianta" viewBox="0 62 480 268" role="img" aria-label="Una casa disegnata: più metri ci stanno, più è grande"></svg>
       <div class="dico"><p class="pillola"><span id="frase"></span><b id="prezzo" aria-live="polite"></b></p><p id="sotto"></p></div>
       <div class="parla"><svg viewBox="0 0 120 132" aria-hidden="true"><path d="M8 132C8 108 30 99 60 99S112 108 112 132Z" fill="#fff6e3"/><path d="M8 132C8 112 24 103 42 100L50 132ZM112 132C112 112 96 103 78 100L70 132Z" fill="#f28a2e"/><path d="M22 118 47 113 48 119 20 125ZM98 118 73 113 72 119 100 125Z" fill="#ffe9a8"/><path d="M29 50C20 62 22 88 32 98H88C98 88 100 62 91 50Z" fill="#4a2412"/><path d="M47 84H73V101C73 109 47 109 47 101Z" fill="#c9845f"/><path d="M36 48H84V68C84 86 73 95 60 95S36 86 36 68Z" fill="#e8a982"/><ellipse cx="43" cy="77" rx="5.500" ry="4" fill="#dd8264"/><ellipse cx="77" cy="77" rx="5.500" ry="4" fill="#dd8264"/><g class="occhi"><ellipse cx="49.500" cy="66" rx="3" ry="3.800" fill="#2f1a10"/><ellipse cx="70.500" cy="66" rx="3" ry="3.800" fill="#2f1a10"/></g><g fill="none" stroke="#2f1a10" stroke-width="2.400" stroke-linecap="round"><circle cx="49.500" cy="66" r="8.500"/><circle cx="70.500" cy="66" r="8.500"/><path d="M58 65Q60 63.500 62 65M36 64 41 65M84 64 79 65"/></g><path d="M50 82Q60 91 70 82Q60 86 50 82Z" fill="#8f2010"/><path d="M60 69Q56.500 76 61 77" fill="none" stroke="#c9845f" stroke-width="2.400" stroke-linecap="round"/><path d="M29 47C29 24 42 13 60 13S91 24 91 47Z" fill="#ffd05c"/><path d="M53 13.500Q60 10 67 13.500L66 45H54Z" fill="#e8ac2f"/><rect x="22" y="44" width="76" height="8" rx="4" fill="#e8ac2f"/></svg><p id="freno"></p></div>
     </div>
@@ -82,7 +86,8 @@ main{padding:30px max(4.4vw,18px) 70px}
 </div></header>
 
 <main><div class="in">
-  <details class="piu"><summary id="t-piu">Aggiungi rata massima, tredicesima e altri dettagli</summary><div>
+  <section id="case" hidden aria-live="polite"><h2 id="t-case"></h2><div class="tris" id="tris" role="group" aria-label="Le case proposte"><div class="conto" id="conto"></div></div></section>
+  <details class="piu" id="piu"><summary id="t-piu">Aggiungi rata massima, tredicesima e altri dettagli</summary><div>
     <div class="campi">
       <div data-stip><label for="tetto" id="l-tetto">Rata del mutuo, al massimo</label><input id="tetto" type="number" inputmode="numeric" min="0" step="50" placeholder="Nessun limite"><small>Quanto vuoi pagare al mese, non di più.</small></div>
       <div data-stip><label for="mens">Prendi mesi in più?</label><select id="mens"><option value="12">No, 12 mensilità</option><option value="13" selected>La tredicesima</option><option value="14">Tredicesima e quattordicesima</option></select></div>
@@ -94,19 +99,20 @@ main{padding:30px max(4.4vw,18px) 70px}
     <h3>Il mutuo e le spese iniziali</h3><div class="campi"><div><label for="tasso">Tasso del mutuo, in %</label><input id="tasso" type="number" inputmode="decimal" min="0" max="20" step="0.01" value="3.75"><small>Il prezzo che paghi per farti prestare i soldi. <span id="t-tasso">3,75% è la media italiana dei nuovi mutui a tasso fisso lungo, ad ottobre 2026.</span></small></div><div><label for="anni">Durata, in anni</label><input id="anni" type="number" inputmode="numeric" min="5" max="40" step="1" value="30"><small>Più è lunga, più la rata è leggera, ma paghi più interessi. Se serve la accorcio io, per finire entro i 75 anni.</small></div><div><label for="scorta">Soldi da non toccare</label><input id="scorta" type="number" inputmode="numeric" min="0" step="500" value="3000"><small>Per la caldaia che si rompe la prima settimana.</small></div><div><label for="fisse">Notaio, tasse e banca</label><input id="fisse" type="number" inputmode="numeric" min="0" step="100" value="6000"><small>Stima: notaio 2.500, imposte 1.550, pratica 1.000, perizia 350, polizza 600. Il notaio ti fa il conto vero.</small></div><div><label class="spunta" for="agenzia"><input id="agenzia" type="checkbox" checked>Compro tramite agenzia</label><small>Conto il 3% del prezzo più IVA. Varia: chiedi prima.</small></div></div>
   </div></details>
 
-<details name="cose" class="cosa" id="terra" hidden open><summary><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#f79a5e"/><path d="M24 38S12.500 27 12.500 20a11.500 11.500 0 0 1 23 0C35.500 27 24 38 24 38Z" fill="#143d2b"/><circle cx="24" cy="20" r="4.500" fill="#f79a5e"/></svg><span id="t-terra"></span></summary><div class="corpo">
-  <div class="campi" style="max-width:480px"><div><label for="mq">Metri che vorresti</label><input id="mq" type="number" inputmode="numeric" min="10" step="5" value="55"></div><div><label for="regione">Regione</label><select id="regione"></select></div></div>
-  <h3>Scegli la provincia</h3><div class="province" id="province" role="group" aria-label="Province"></div>
+<h2 style="margin-top:34px">Vuoi capire meglio?</h2>
+<details name="cose" class="cosa" id="terra" hidden><summary><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#f79a5e"/><path d="M24 38S12.500 27 12.500 20a11.500 11.500 0 0 1 23 0C35.500 27 24 38 24 38Z" fill="#143d2b"/><circle cx="24" cy="20" r="4.500" fill="#f79a5e"/></svg><span id="t-terra"></span></summary><div class="corpo">
+  <h3 style="margin-top:0">Scegli la provincia</h3><div class="province" id="province" role="group" aria-label="Province"></div>
   <h3 id="t-vicini" aria-live="polite"></h3><div class="vicini" id="vicini"></div><small id="n-vicini" style="margin-top:10px"></small>
-  <details class="dentro"><summary id="t-comuni"></summary><div id="comuni"></div></details></div></details>
+  <details class="dentro"><summary id="t-comuni"></summary><div id="comuni"></div></details>
+  <details class="dentro" id="dove" hidden><summary id="t-dove"></summary><p id="t-zone" style="margin:8px 0"></p><div id="zone"></div></details>
+  <div style="max-width:260px;margin-top:18px"><label for="regione" style="display:block;font-weight:600;margin-bottom:6px">Cambia regione</label><select id="regione"></select></div></div></details>
 <details name="cose" class="cosa"><summary><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#ffcf5c"/><circle cx="24" cy="24" r="13" fill="none" stroke="#143d2b" stroke-width="3"/><path d="M29 19a7 7 0 1 0 0 10M15.500 22.500H25M15.500 26.500H25" fill="none" stroke="#143d2b" stroke-width="2.600" stroke-linecap="round"/></svg><span id="quale"></span></summary><div class="corpo"><div id="paga"></div><p id="fermo" hidden style="margin-top:14px;font-weight:600"></p><small id="extra" style="margin-top:10px"></small>
   <details class="dentro"><summary>Tutte le spese, una per una</summary><div id="tenere"></div><p id="affitto" style="margin:16px 0" hidden></p><h3>Correggi le stime</h3><div class="campi"><div><label for="condo">Condominio, al mese</label><input id="condo" type="number" inputmode="numeric" min="0" step="10" value="100"><small>Può andare da 50 a oltre 200. Chiedilo sempre: nell'annuncio spesso manca.</small></div><div><label for="tari">Rifiuti, all'anno</label><input id="tari" type="number" inputmode="numeric" min="0" step="10" value="344"><small>La TARI. È la media per tre persone in 100 metri: da solo di solito paghi meno.</small></div><div><label for="acqua">Acqua e internet, al mese</label><input id="acqua" type="number" inputmode="numeric" min="0" step="5" value="50"><small>Stima a occhio, non una media ufficiale.</small></div><div><label for="manu">Riparazioni, % del prezzo all'anno</label><input id="manu" type="number" inputmode="decimal" min="0" max="5" step="0.1" value="1"><small>Non arriva una bolletta: sono soldi da mettere via per caldaia, infissi, tetto.</small></div></div><small style="margin-top:14px;max-width:70ch">Luce e gas sono medie: una casa vecchia può costare molto di più, una in classe A molto meno. Se il riscaldamento è centralizzato, lo paghi nel condominio. L'IMU, la tassa sulla casa, non si paga se ci abiti e non è di lusso.</small></details></div></details>
-<details name="cose" class="cosa" id="dove" hidden><summary><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#ffcf5c"/><path d="M11 37V22l8-6 8 6v15ZM29 37V12h9v25Z" fill="#143d2b"/><path d="M17 26h4v5h-4ZM32 17h3v4h-3ZM32 25h3v4h-3Z" fill="#ffcf5c"/></svg><span id="t-dove"></span></summary><div class="corpo"><p id="t-zone" style="font-weight:600"></p><div id="zone"></div></div></details>
 <details name="cose" class="cosa"><summary><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#9fd3b0"/><path d="M12 25c0-6 5-9 12-9 3 0 5 .6 7 1.700L35 15v6l3 2v5l-4 2-2 5h-4v-3h-6v3h-4l-2-5c-2.500-1.300-4-3-4-5Z" fill="#143d2b"/><circle cx="31.500" cy="23" r="1.500" fill="#9fd3b0"/></svg><span id="verdetto"></span></summary><div class="corpo"><div class="pila"><div id="salva"></div><p id="costa"></p><p id="tieni"></p><small id="nota"></small><div style="max-width:250px" class="campi"><div><label for="mese">Metto via al mese, in euro</label><input id="mese" type="number" inputmode="numeric" min="0" step="50" value="300"></div></div></div>
-  <details class="dentro"><summary>I soldi che servono il primo giorno</summary><div id="subito"></div></details></div></details>
+  <details class="dentro"><summary>I soldi che servono il primo giorno</summary><div id="subito"></div></details>
+  <h3 id="t-leve"></h3><p>Quanto sale il prezzo se cambi una cosa sola.</p><div id="leve" style="margin-top:8px"></div></div></details>
 <details name="cose" class="cosa"><summary><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#ffcf5c"/><rect x="11" y="12" width="22" height="9" rx="2" fill="#143d2b"/><path d="M33 16.500h4V26H24v4" fill="none" stroke="#143d2b" stroke-width="3"/><rect x="21.500" y="29" width="5" height="10" rx="1.500" fill="#143d2b"/></svg><span id="t-lavori"></span></summary><div class="corpo"><div class="liv" id="liv" role="group" aria-label="Lavori da fare"></div><p id="effetto" aria-live="polite" style="margin-top:16px;font-weight:600"></p><p id="bonus" style="margin-top:10px"></p>
   <details class="dentro"><summary>Ho un preventivo</summary><div class="campi"><div><label for="lavori">Costo dei lavori al metro quadro</label><input id="lavori" type="number" inputmode="numeric" min="0" step="50" value="0"><small>Hai un preventivo? Dividi il totale per i metri, IVA compresa.</small></div><div><label class="spunta" for="inmutuo"><input id="inmutuo" type="checkbox" checked>Metto i lavori nel mutuo</label><small>Conto fino all'80% dei lavori. Non tutte le banche lo fanno. Con l'aiuto dello Stato li conto tutti a carico tuo.</small></div></div><small style="margin-top:18px;max-width:70ch">Sono stime larghe: cambiano molto tra Nord e Sud, e tra un'impresa e l'altra. Chiedi almeno tre preventivi e tieni un 10-15% in più per gli imprevisti. Di solito la banca paga i lavori a pezzi, mentre vanno avanti. I prezzi ufficiali valgono per case in stato normale: una da rifare dovrebbe costare meno, quindi per quella scrivi il prezzo dell'annuncio in «Rendi il conto più preciso».</small></details></div></details>
-<details name="cose" class="cosa"><summary><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#f79a5e"/><path d="M12 36V28h7v8ZM21 36V21h7v15ZM30 36V13h7v23Z" fill="#143d2b"/></svg><span id="t-leve"></span></summary><div class="corpo"><p>Quanto sale il prezzo se cambi una cosa sola.</p><div id="leve" style="margin-top:8px"></div></div></details>
 <details name="cose" class="cosa"><summary><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#9fd3b0"/><path d="M24 10 38 18v3H10v-3ZM13 23h4v10h-4ZM22 23h4v10h-4ZM31 23h4v10h-4ZM11 35h26v3H11Z" fill="#143d2b"/></svg><span>Cosa chiedere in banca</span></summary><div class="corpo"><ul id="domande">
     <li>Con il mio contratto di lavoro mi fate il mutuo? Serve qualcuno che garantisca per me?</li>
     <li>Quanta parte del prezzo mi prestate: l'80% o di più?</li>
@@ -125,7 +131,11 @@ main{padding:30px max(4.4vw,18px) 70px}
   <small style="margin-top:28px;max-width:62ch">Prototipo. È una stima per orientarti, non una consulenza. I numeri che scrivi restano su questa pagina. Regole controllate il 30 dicembre 2026.</small>
   <details class="dentro" style="margin-top:4px"><summary>Come faccio i conti</summary><p style="margin:14px 0">La rata più le rate che paghi già non superano un terzo del netto, contando in media anche tredicesima e quattordicesima. Le conto al 90%, perché su quelle pesano di più le tasse: è una stima. Per vedere quanto ti resta, invece, uso un mese normale, senza. Il mutuo normale arriva all'80% del prezzo. Con la garanzia conto fino al 100%, massimo 250.000 euro. Il mutuo finisce entro i 75 anni del più grande: alcune banche arrivano a 80. Le spese le paghi con i tuoi risparmi. In più controllo che, pagate rata e spese di casa, ti resti ogni mese la cifra che hai scelto: se non resta, abbasso il prezzo. Aggiungo l'imposta sul mutuo prima casa, 0,25%.</p>
   <p style="margin:14px 0">È una stima per orientarti: prima casa comprata da un privato, tasso fisso. Non è una consulenza né una promessa della banca, che guarda anche contratto, età e storia dei pagamenti.</p>
+  <p style="margin:14px 0">Dalla RAL al netto: tolgo il 9,19% di contributi, l'Irpef 2027 (23% fino a 28.000 euro, 33% fino a 55.000, 43% oltre) con la detrazione da lavoro e il taglio del cuneo, e un 2% per Regione e Comune. Non conto figli, premi, fondo pensione o altri bonus: se hai la busta paga, scrivi il netto.</p>
+  <p style="margin:14px 0">Le case proposte non sono annunci: sono metri per prezzo medio ufficiale del Comune. Le distanze sono in linea d'aria tra i centri.</p>
   <ul class="fonti">
+    <li>Irpef 2027: <a href="https://www.fisco7.it/2026/12/legge-di-bilancio-2027-approvata-le-principali-novita-fiscali-del-testo-definitivo/">legge di bilancio 2027, riassunta da Fisco 7</a>. Il limite di 55.000 euro vale solo per il 2027.</li>
+    <li>Posizione dei Comuni: <a href="https://www.geonames.org/">GeoNames</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.it">CC BY 4.0</a>.</li>
     <li><a href="https://bancafucino.it/sites/default/files/2026-09/Guida-Il-Mutuo-per-la-casa_Mod_Feb_2026.pdf">Guida della Banca d'Italia sul mutuo</a>: un terzo del reddito, 80% del valore. Edizione 2026.</li>
     <li>Tasso: <a href="https://data.ecb.europa.eu/data/datasets/MIR/MIR.M.IT.B.A2C.P.R.A.2250.EUR.N">Banca centrale europea</a>, nuovi mutui casa in Italia con tasso fermo per oltre 10 anni. Non comprende le altre spese del mutuo.</li>
     <li><a href="https://res.cloudinary.com/dlhhugvi8/image/upload/v1754397588/facile.it/documents/ufficio-stampa/Cs_costi_accessori_mutuo_ok_e99b3c6425.pdf">Spese medie</a>: stima di Facile.it.</li>
@@ -144,14 +154,21 @@ main{padding:30px max(4.4vw,18px) 70px}
 const $=i=>document.getElementById(i),num=i=>Math.max(0,parseFloat($(i).value)||0);
 const euro=n=>new Intl.NumberFormat('it-IT',{maximumFractionDigits:0,useGrouping:'always'}).format(n)+'\u00a0€';
 const giu=n=>Math.floor(n/1000)*1000;
-let strada=80,due=false,spesa=false; // spesa: si parte da quanto si vuole pagare al mese, senza stipendio
+let strada=80,due=false,spesa=false,ral=false,scelta=0; // spesa: si parte da quanto si vuole pagare al mese, senza stipendio
 const eta=()=>due?[num('eta'),num('eta2')]:[num('eta')];
 const durata=()=>{const a=Math.min(40,Math.max(5,num('anni'))),x=Math.min(a,75-Math.max(...eta()));return x<5?0:Math.floor(x)};
 // in coppia si parla al plurale
 const voi=t=>!due?t:[['Ti frena lo stipendio','Vi frenano gli stipendi'],['non lo stipendio','non gli stipendi'],['il tuo stipendio si divide','i vostri stipendi si dividono'],['Il tuo stipendio regge','I vostri stipendi reggono'],['lo metti tu','lo mettete voi'],['Per farti','Per farvi'],['Hai scelto','Avete scelto'],['Hai scritto','Avete scritto'],['hai scelto','avete scelto'],['hai ','avete '],['vuoi','volete'],['potresti','potreste'],['potresti riavere','potreste riavere'],['se ci abiti','se ci abitate'],['se paghi','se pagate'],['ti conviene','vi conviene'],['paghi già','pagate già'],['Ci arrivi','Ci arrivate'],['ci arrivi','ci arrivate'],['arrivi a','arrivate a'],['trovi','trovate'],['Sei al','Siete al'],['ti lascerebbe','vi lascerebbe']].reduce((x,[a,b])=>x.replaceAll(a,b),t).replace(/\bTi\b/g,'Vi').replace(/\bti\b/g,'vi');
 // la banca guarda l'anno intero; le mensilità in più valgono un po' meno perché lì pesano di più le tasse
-const medio=(n,m)=>num(n)*(12+(Number($(m).value)-12)*.9)/12;
-const base=()=>({netto:num('netto')+(due?num('netto2'):0),medio:medio('netto','mens')+(due?medio('netto2','mens2'):0),risparmi:num('risparmi'),altre:num('altre'),scorta:num('scorta'),fisse:num('fisse'),tasso:Math.min(20,num('tasso')),anni:durata(),ag:$('agenzia').checked?.0366:0,met:num('metro'),vivere:num('vivere'),persone:Math.min(4,Math.max(1,Math.round(num('persone')))),condo:num('condo'),tari:num('tari'),acqua:num('acqua'),manu:Math.min(5,num('manu')),lav:num('lavori'),tetto:$('tetto').value===''?Infinity:num('tetto'),inm:$('inmutuo').checked});
+const pieni=m=>12+(Number($(m).value)-12)*.9;
+// dalla RAL al netto dell'anno: contributi 9,19%, Irpef 2027 (23%, 33% fino a 55.000, 43%), detrazione da lavoro, taglio del cuneo, addizionali locali al 2%
+const annoNetto=R=>{const x=R*(1-.0919),irpef=.23*Math.min(x,28000)+.33*Math.max(0,Math.min(x,55000)-28000)+.43*Math.max(0,x-55000);
+  const det=(x<=15000?1955:x<=28000?1910+1190*(28000-x)/13000:x<=50000?1910*(50000-x)/22000:0)+(x>25000&&x<=35000?65:0)+(x>20000&&x<=32000?1000:x>32000&&x<=40000?(40000-x)/8:0);
+  const imposta=Math.max(0,irpef-det),bonus=x<=8500?x*.071:x<=15000?x*.053:x<=20000?x*.048:0,tratt=x<=15000&&irpef>1880?1200:0;
+  return Math.max(0,x-imposta-(imposta>0?x*.02:0)+bonus+tratt)};
+const mensile=k=>ral?annoNetto(num(k?'ral2':'ral'))/pieni(k?'mens2':'mens'):num(k?'netto2':'netto');
+const medio=k=>mensile(k)*pieni(k?'mens2':'mens')/12;
+const base=()=>({netto:mensile(0)+(due?mensile(1):0),medio:medio(0)+(due?medio(1):0),risparmi:num('risparmi'),altre:num('altre'),scorta:num('scorta'),fisse:num('fisse'),tasso:Math.min(20,num('tasso')),anni:durata(),ag:$('agenzia').checked?.0366:0,met:num('metro'),vivere:num('vivere'),persone:Math.min(4,Math.max(1,Math.round(num('persone')))),condo:num('condo'),tari:num('tari'),acqua:num('acqua'),manu:Math.min(5,num('manu')),lav:num('lavori'),tetto:$('tetto').value===''?Infinity:num('tetto'),inm:$('inmutuo').checked});
 // partendo dalla spesa il limite è quella cifra: solo per la rata, oppure per rata e spese di casa insieme
 const leggi=()=>{const d=base();if(!spesa)return d;const x=num('spesa'),si=$('incluse').checked;
   return{...d,altre:0,vivere:0,medio:Infinity,netto:si?x:Infinity,tetto:si?Infinity:x,mens:x,incl:si,fissa:si&&$('spese').value!==''?num('spese'):null}};
@@ -183,8 +200,7 @@ function casetta(q,P,mr,sp){
   else{o+=`<rect x="${x+w*.72}" y="${y-t*.86}" width="24" height="50" fill="#c9522b"/><rect x="${x}" y="${y-2}" width="${w}" height="${h+2}" fill="#fff8ea"/><path d="M${x-18} ${y}L240 ${y-t}L${x+w+18} ${y}Z" fill="#f28a2e" stroke="#f28a2e" stroke-width="8" stroke-linejoin="round"/><circle cx="240" cy="${y-t*.38}" r="10" fill="#ffcf5c" stroke="${c}" stroke-width="3"/>`;
     const n=w>250?4:2,p=w/(n+1),riga=(b,porta)=>{for(let i=0;i<n;i++){const X=x+p*(i<n/2?i:i+1)+p/2-17;o+=fin(X,b)}if(!porta)o+=fin(223,b)};
     if(due2)riga(y+16,false);riga(300-h+(due2?80:24),true);o+=`<rect x="219" y="${due2?232:226}" width="42" height="68" rx="4" fill="#17603f"/><circle cx="252" cy="268" r="3" fill="#ffcf5c"/>`;
-    const et=(X,Y,n,v,a,b)=>`<path d="M${X} ${Y+20}L${a} ${b}" stroke="${c}" stroke-width="4"/><circle cx="${a}" cy="${b}" r="6" fill="${c}" stroke="#fff8ea" stroke-width="2.500"/><rect x="${X-107}" y="${Y-22}" width="214" height="44" rx="22" fill="${c}"/><text x="${X}" y="${Y+6.500}" text-anchor="middle" font-size="18.500" font-weight="600" fill="#fff8ea">${n} ${euro(v)} al mese</text>`;
-    o+=et(109,24,'Mutuo',mr,240-w*.3,y-t*.4+4)+et(371,24,'Spese',sp,240+w*.3,y-t*.4+4)}
+  }
   $('pianta').innerHTML=o}
 
 // prezzi ufficiali per Comune
@@ -203,7 +219,7 @@ function ufficiale(){const z=$('zona').value,v=z?qui[2].filter(x=>x[0]===z):urba
   return{m:z?(v[0][3]+v[0][4])/2:centro(qui),a:z?v[0][3]:Math.min(...v.map(x=>x[3])),b:z?v[0][4]:Math.max(...v.map(x=>x[4])),l1:g(5),l2:g(6)}}
 function prendi(z){const u=ufficiale();$('metro').value=Math.round(u.m);forbice()}
 function forbice(){if(!qui){$('forbice').textContent='';return}const u=ufficiale();$('forbice').textContent=`Da ${euro(u.a)} a ${euro(u.b)} al metro. ${$('zona').value?'Uso il centro.':'Uso la zona di mezzo.'}`}
-function scegli(c,tieni){qui=c;prov=c[1];$('comune').value=c[0];$('lista').hidden=true;$('stato').textContent=`${dati.province[c[1]]||c[1]}. Prezzi ufficiali, ${dati.periodo}.`;
+function scegli(c,tieni){qui=c;prov=c[1];if(!tieni)scelta=0;$('comune').value=c[0];$('lista').hidden=true;$('stato').textContent=`${dati.province[c[1]]||c[1]}. Prezzi ufficiali, ${dati.periodo}.`;
   $('zona').innerHTML='<option value="">Tutto il Comune</option>'+c[2].map(z=>`<option value="${esc(z[0])}">${esc(z[2]||z[0])} (${FA[z[1]]||z[1]})</option>`).join('');
   if(tieni){$('zona').value=tieni.zona;if($('zona').selectedIndex<0)$('zona').value='';forbice()}else prendi();tutto()}
 function cerca(){const t=piano($('comune').value);if(!dati||t.length<2){$('lista').hidden=true;return[]}
@@ -260,6 +276,44 @@ fetch('tassi.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{if(!(j.
 
 const barre=(r,max)=>r.map(([n,v,t,c])=>`<div class="riga"><span>${n}</span><b>${t}</b><i style="--w:${max?Math.min(100,v/max*100):0}%;${c?'--c:'+c:''}"></i></div>`).join('');
 
+// tre case: dove cerchi tu, la più vicina in cui ci stanno i tuoi metri, la più economica nei dintorni
+let luoghi=null,CASE=[];
+fetch('coordinate.json').then(r=>r.ok?r.json():null).then(j=>{luoghi=j;tutto()}).catch(()=>{});
+const pos=c=>luoghi?.[c[1]]?.[c[0]];
+const km=(a,b)=>{const r=Math.PI/180;return 6371*Math.hypot((b[1]-a[1])*r*Math.cos((a[0]+b[0])/2*r),(b[0]-a[0])*r)};
+const nomeCasa=q=>q<28?'Un posto piccolo':q<45?'Monolocale':q<72?'Bilocale':q<100?'Trilocale':'Tre camere';
+const RAGGIO=40;
+function proposte(d,p){
+  const Q=num('mq');if(!qui||!Q||!d.met)return[];
+  const casa=(c,m,max,tag,k)=>{const P=Math.min(max,Q*m),e={...d,met:m},x=conto(P,e,strada),r=rt(x.m,e),s=somma(P,e);return{c,m,P,q:P/m,tag,k,d:e,x,r,s,re:d.netto-d.altre-r-s}};
+  const R=[casa(qui,d.met,p,'Dove cerchi tu')],io=pos(qui),mie=REG[regione()][0].split(' ');
+  // gli altri Comuni della regione in cui quei metri rientrano sia nel budget sia nella spesa al mese
+  const V=dati.comuni.filter(c=>c!==qui&&mie.includes(c[1])).map(c=>({c,m:centro(c),k:io&&pos(c)?km(io,pos(c)):io?Infinity:c[1]===qui[1]?0:Infinity})).filter(x=>x.k<Infinity&&(e=>conto(Q*x.m,e,strada).tot<=d.risparmi-d.scorta&&spazio(Q*x.m,e)>=0)({...d,met:x.m}));
+  if(!V.length)return R;
+  const B=V.slice().sort((a,b)=>a.k-b.k||b.m-a.m)[0],vic=V.filter(x=>x!==B&&x.m<B.m&&(!io||x.k<=RAGGIO)).sort((a,b)=>a.m-b.m||a.k-b.k)[0];
+  R.push(casa(B.c,B.m,Infinity,io?`La più vicina per ${Q} metri`:'Nella stessa provincia',io?B.k:null));
+  if(vic)R.push(casa(vic.c,vic.m,Infinity,io?`La più economica entro ${RAGGIO} km`:'La più economica della provincia',io?vic.k:null));
+  return R}
+// poche voci: il dettaglio completo sta più sotto
+const GR={'Luce':'Bollette','Gas, con il riscaldamento':'Bollette','Acqua e internet':'Bollette','Condominio':'Condominio e rifiuti','Rifiuti':'Condominio e rifiuti','Riparazioni, da mettere via':'Manutenzione'};
+const gruppi=v=>Object.entries(v.reduce((a,[n,x])=>{const g=GR[n]||n;a[g]=(a[g]||0)+x;return a},{}));
+function mostra(d,P){
+  CASE=proposte(d,P);$('case').hidden=!CASE.length;if(!CASE.length)return;
+  scelta=Math.min(scelta,CASE.length-1);const Q=num('mq'),n=['','Una casa','Due case','Tre case'][CASE.length],ce=x=>euro(Math.round(x));
+  $('t-case').textContent=CASE.length===1?(CASE[0].q>=15?'La casa che '+(due?'potete':'puoi')+' permetterti':'Per ora niente alla tua portata'):`${n} da guardare`;
+  $('tris').style.setProperty('--n',CASE.length);
+  const conto$=$('conto');conto$.style.setProperty('--o',scelta*2+1);
+  $('tris').innerHTML=CASE.map((x,i)=>{const no=x.q<15,ri=(a,b)=>`<span class="ri">${a}<b>${b}</b></span>`;
+    return`<button type="button" data-i="${i}" aria-pressed="${i===scelta}"><em>${x.tag}</em><strong>${no?'Per ora no':nomeCasa(x.q)+', '+Math.floor(x.q+1e-6)+' m²'}</strong><span>${esc(x.c[0])}${x.k!=null?`, a ${Math.max(1,Math.round(x.k))} km`:''}</span><span class="pr">${no?'0\u00a0€':euro(giu(x.P+1e-6))}</span>`+(no?'<span>Il budget non basta ancora.</span>':ri('Ogni mese',ce(x.r+x.s))+(spesa?'':ri(x.re<0?'Mancano':voi('Ti restano'),ce(Math.abs(x.re))))+ri('Servono subito',ce(x.x.tot)))+'</button>'}).join('');$('tris').append(conto$);[...$('tris').children].forEach((e,i)=>{if(e!==conto$)e.style.order=i*2});
+  const x=CASE[scelta];$('conto').hidden=x.q<15;if(x.q<15)return;
+  const t=x.x,mx=Math.max(t.ant,t.ag,t.banca,t.lav,1),v=[['Mutuo'+(x.r?`, ${d.anni} anni`:''),x.r,'#c2452a'],...gruppi(tenere(x.P,x.d)).map(([a,b])=>[a,b,'#f2a03d']),...(d.altre?[['Altre rate',d.altre,'#8b8677']]:[]),...(spesa?[]:[[x.re<0?'Mancano':voi('Ti restano'),x.re,'#3f8a4c']])].filter(y=>Math.abs(y[1])>=.5),my=Math.max(...v.map(y=>y[1]),1),resto=d.risparmi-t.tot;
+  $('conto').innerHTML=`<div><h3>Servono subito <b>${ce(t.tot)}</b></h3>${barre([['Anticipo',t.ant,euro(t.ant)],...(t.lav>=1?[['Lavori, la parte senza mutuo',t.lav,euro(t.lav)]]:[]),...(t.ag?[['Agenzia',t.ag,euro(t.ag)]]:[]),['Notaio, tasse e banca',t.banca,euro(t.banca)]],mx)}<small>Del tuo budget restano ${ce(Math.max(0,resto))} da parte per gli imprevisti.</small></div>
+   <div><h3>Ogni mese <b>${ce(x.r+x.s)}</b></h3>${barre(v.map(([a,b,c])=>[a,Math.max(0,b),euro(Math.abs(b)),c]),my)}</div>
+   ${scelta?`<div class="fine"><p>${esc(x.c[0])} costa circa ${euro(x.m)} al metro.${x.k!=null?' La distanza è in linea d\'aria.':''}</p><button type="button" id="vai">Cerca a ${esc(x.c[0])}</button></div>`:''}`;
+  $('conto').querySelectorAll('small').forEach(e=>e.textContent=due?e.textContent.replace('Del tuo budget','Del vostro budget'):e.textContent);
+  if($('vai'))$('vai').onclick=()=>{scelta=0;scegli(x.c);$('inizio').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}}
+$('tris').onclick=e=>{const b=e.target.closest('button[data-i]');if(!b)return;scelta=+b.dataset.i;tutto();$('tris').children[scelta]?.focus()};
+
 function tutto(){
   const d=leggi(),p={80:prezzo(d,80),100:prezzo(d,100)},P=p[strada],c=conto(P,d,strada),met=num('metro'),q=met?P/met:0;
   $('s80').setAttribute('aria-pressed',strada===80);$('s100').setAttribute('aria-pressed',strada===100);
@@ -267,7 +321,7 @@ function tutto(){
   const i=d.tasso/1200,rata=rt(c.m,d);
   $('titolo').textContent=`${due?'Che casa potete permettervi':'Che casa puoi permetterti'} ${inReg(regione())}?`;
   $('solo').setAttribute('aria-pressed',!due);$('coppia').setAttribute('aria-pressed',due);
-  document.querySelectorAll('[data-due]').forEach(e=>e.hidden=!due||spesa&&e.querySelector('#netto2,#mens2')!==null);document.querySelectorAll('[data-stip]').forEach(e=>e.hidden=spesa);document.querySelectorAll('[data-spesa]').forEach(e=>e.hidden=!spesa);$('c-spese').hidden=!(spesa&&$('incluse').checked);$('m-stip').setAttribute('aria-pressed',!spesa);$('m-spesa').setAttribute('aria-pressed',spesa);$('t-piu').textContent=spesa?'Aggiungi età, zona e altri dettagli':'Aggiungi rata massima, tredicesima e altri dettagli';$('l-eta').textContent=due?'Età della prima persona':'La tua età';$('l-netto').textContent=due?'Io guadagno al mese':'Guadagno al mese';$('l-spesa').textContent=$('incluse').checked?'Spesa al mese':'Mutuo al mese';$('l-risparmi').textContent=spesa?'Budget iniziale':due?'Abbiamo da parte':'Ho da parte';$('c-risp').style.gridColumn=due&&!spesa?'1/-1':'';$('l-comune').textContent=due?'Cerchiamo casa a':'Cerco casa a';
+  document.querySelectorAll('[data-due]').forEach(e=>e.hidden=!due||spesa&&e.querySelector('#netto2,#mens2')!==null);document.querySelectorAll('[data-stip]').forEach(e=>e.hidden=spesa);document.querySelectorAll('[data-spesa]').forEach(e=>e.hidden=!spesa);$('c-spese').hidden=!(spesa&&$('incluse').checked);$('modo').value=spesa?'spesa':ral?'ral':'netto';document.querySelectorAll('[data-m]').forEach(e=>e.hidden=e.dataset.m!==$('modo').value);$('da-ral').hidden=!ral||spesa;$('da-ral').textContent=ral?`Sono circa ${euro(d.netto)} netti al mese${due?' in due':''}, per ${$('mens').value} mensilità.`:'';$('c-comune').classList.toggle('meta',!due||spesa);$('t-piu').textContent=spesa?'Aggiungi età, zona e altri dettagli':'Aggiungi rata massima, tredicesima e altri dettagli';$('l-eta').textContent=due?'Età della prima persona':'La tua età';$('l-risparmi').textContent='Budget iniziale';$('l-comune').textContent=due?'Cerchiamo casa a':'Cerco casa a';
   const soldi=d.risparmi-d.scorta,reddito=P>0&&c.m<c.lim-1;
   let f;
   const casa=spazio(P,d)<limite(d),mio2=d.tetto<terzo(d);
@@ -308,14 +362,14 @@ function tutto(){
   $('tenere').innerHTML=spesa?rg('Mutuo',euro(mr))+v.map(([n,x])=>rg(n,euro(x))).join('')+rg('In tutto',euro(mr+sp),'fin'):rg(due?'Guadagnate':'Guadagni',euro(d.netto),'testa-r')+rg('Mutuo','- '+euro(mr))+v.map(([n,x],k)=>rg(n,'- '+euro(x),k===v.length-1&&!d.altre?'meno':'')).join('')+(d.altre?rg('Altre rate','- '+euro(d.altre),'meno'):'')+rg(re<0?'Mancano':voi('Ti restano'),euro(Math.abs(re)),'fin');
   casetta(q,P,mr,sp);$('paga').innerHTML=barre(pz.map(([n,x,c])=>[n,Math.max(0,x),euro(x),c]),tt);
 
-  const a=num('netto'),b=num('netto2'),lor=Math.min(a,b),rf=lor-d.altre-mr-sp;
+  const a=mensile(0),b=mensile(1),lor=Math.min(a,b),rf=lor-d.altre-mr-sp;
   $('fermo').hidden=spesa||!(due&&a&&b&&B);$('fermo').textContent=`E se uno dei due si ferma? Con il solo stipendio più basso, ${euro(lor)}, pagata la casa ${rf<0?'mancherebbero '+euro(-rf)+' ogni mese. Tenete una scorta più grande o guardate una casa che costa meno':'resterebbero '+euro(rf)+' al mese'}.`;
   for(const i of['sotto','freno'])$(i).textContent=voi($(i).textContent);
 
   // quanto costerebbe affittarla, se il prezzo al metro è quello ufficiale
   const uf=qui&&ufficiale(),mqB=met?B/met:0;$('affitto').hidden=!(uf&&uf.l2&&Math.round(uf.m)===met&&mqB);
   if(uf)$('affitto').textContent=`In affitto, una casa così qui costerebbe da ${euro(uf.l1*mqB)} a ${euro(uf.l2*mqB)} al mese, più bollette e condominio. Sono valori ufficiali: gli annunci possono chiedere di più.`;
-  dove(d);
+  dove(d);mostra(d,P);
 
   // la casa in testa
   const t=conto(T,d,strada),manca=Math.max(0,t.tot-soldi),mese=num('mese'),r=rt(t.m,d);
@@ -349,13 +403,13 @@ function tutto(){
 document.addEventListener('input',tutto);
 $('s80').onclick=()=>{strada=80;tutto()};$('s100').onclick=()=>{strada=100;tutto()};
 const chi=x=>{if(x===due)return;due=x;const v=$('vivere'),n=$('persone');if(v.value===(x?'600':'1000'))v.value=x?1000:600;if(n.value===(x?'1':'2'))n.value=x?2:1;tutto()};
-$('m-stip').onclick=()=>{spesa=false;tutto()};$('m-spesa').onclick=()=>{spesa=true;tutto()};
+$('modo').oninput=e=>{e.stopPropagation();spesa=e.target.value==='spesa';ral=e.target.value==='ral';tutto()};
 $('solo').onclick=()=>chi(false);$('coppia').onclick=()=>chi(true);
 $('liv').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=b.dataset.l;$('lavori').value=LIV[i].v;tutto();$('liv').children[i].focus()};
 $('copia').onclick=async()=>{try{await navigator.clipboard.writeText([...$('domande').children].map(x=>'- '+x.textContent).join('\n'));$('copiato').textContent='Copiate.'}catch{$('copiato').textContent='Non riesco a copiare: selezionale a mano.'}};
 tutto();
-const hot=window.claude?.hot;hot?.snapshot?.(()=>({strada,due,spesa,mio,luogo:qui?{nome:qui[0],sigla:qui[1],zona:$('zona').value}:null,v:[...document.querySelectorAll('input,#mens,#mens2')].map(e=>[e.id,e.type==='checkbox'?e.checked:e.value])}));
-const torna=s=>{if(!s?.v)return;strada=s.strada===100?100:80;due=!!s.due;spesa=!!s.spesa;mio=!!s.mio;s.v.forEach(([i,v])=>{const e=$(i);if(e&&(i!=='tasso'||mio))e.type==='checkbox'?e.checked=v:e.value=v});if(s.luogo){attesa=s.luogo;if(dati){const c=dati.comuni.find(c=>c[0]===attesa.nome&&c[1]===attesa.sigla);if(c){scegli(c,attesa);return}}}tutto()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({strada,due,spesa,ral,scelta,mio,luogo:qui?{nome:qui[0],sigla:qui[1],zona:$('zona').value}:null,v:[...document.querySelectorAll('input,#mens,#mens2')].map(e=>[e.id,e.type==='checkbox'?e.checked:e.value])}));
+const torna=s=>{if(!s?.v)return;strada=s.strada===100?100:80;due=!!s.due;spesa=!!s.spesa;ral=!!s.ral;scelta=s.scelta|0;mio=!!s.mio;s.v.forEach(([i,v])=>{const e=$(i);if(e&&(i!=='tasso'||mio))e.type==='checkbox'?e.checked=v:e.value=v});if(s.luogo){attesa=s.luogo;if(dati){const c=dati.comuni.find(c=>c[0]===attesa.nome&&c[1]===attesa.sigla);if(c){scegli(c,attesa);return}}}tutto()};
 hot?.ready?hot.ready(torna):torna(hot?.data);
 }
 </script>

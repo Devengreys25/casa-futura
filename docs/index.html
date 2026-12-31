@@ -41,7 +41,7 @@ main{padding:30px max(4.4vw,18px) 70px}
 .piu{margin-bottom:26px}.piu>summary{display:inline-flex;align-items:center;min-height:52px;padding:8px 22px;border-radius:14px;background:light-dark(#fbe7bd,#2b4336);font-weight:600;list-style:none}.piu>summary::-webkit-details-marker,.cosa>summary::-webkit-details-marker{display:none}.piu>div{padding:22px 0 6px}
 .strade{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));max-width:600px}.strade button,.liv button,.vicini button{background:var(--card);color:var(--ink);border:2px solid var(--line);padding:11px 16px;text-align:left;line-height:1.25}.strade b{display:block;font-size:24px}.strade button[aria-pressed=true],.liv button[aria-pressed=true]{border-color:var(--link);box-shadow:inset 0 0 0 2px var(--link)}
 h2{font-size:clamp(28px,3.4vw,40px);line-height:1.05;font-weight:800;letter-spacing:-.015em;margin:0 0 18px;text-wrap:balance}
-#case{margin-bottom:30px}.tris{display:grid;gap:12px}@media(min-width:820px){.tris{grid-template-columns:repeat(var(--n,3),1fr)}}
+#case{margin-bottom:30px}.capo{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between;align-items:center;margin-bottom:18px}.capo h2{margin:0}.misure{display:flex;gap:6px}.misure button{background:var(--card);color:var(--ink);border:2px solid var(--line);padding:0 13px;min-height:46px;font-size:17px}.misure button[aria-pressed=true]{background:var(--verde);border-color:var(--verde);color:#fff8ea}.tris{display:grid;gap:12px}@media(min-width:820px){.tris{grid-template-columns:repeat(var(--n,3),1fr)}}
 .tris button{background:var(--card);color:var(--ink);border:3px solid transparent;border-radius:20px;padding:18px 20px;text-align:left;display:grid;gap:3px;align-content:start;font-weight:500}.tris button[aria-pressed=true]{border-color:var(--link)}
 .tris em{font-style:normal;color:var(--soft);font-size:16px}.tris strong{font-size:22px;line-height:1.15;font-weight:700;overflow-wrap:anywhere}.tris .pr{font-size:36px;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:6px 0 8px}.tris .ri{display:flex;justify-content:space-between;gap:10px;font-size:17px;padding:5px 0;border-top:1px solid var(--line)}.tris .ri b{font-weight:700;white-space:nowrap}
 .conto{order:var(--o);background:var(--card);border-radius:20px;padding:22px 22px 24px;display:grid;gap:26px 56px}@media(min-width:820px){.conto{order:9;grid-column:1/-1;grid-template-columns:1fr 1fr;padding:26px 30px 28px}}.conto h3{margin:0 0 6px;font-size:22px}.conto h3 b{float:right}.conto .fine{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}.conto .fine button{background:var(--verde);color:#fff8ea;padding:0 22px}.conto .fine p{flex:1 1 300px}
@@ -72,7 +72,7 @@ h2{font-size:clamp(28px,3.4vw,40px);line-height:1.05;font-weight:800;letter-spac
         <div id="c-risp"><label for="risparmi" id="l-risparmi">Budget iniziale</label><div class="eu"><input id="risparmi" type="number" inputmode="numeric" min="0" step="500" value="30000"></div></div>
         <div data-spesa hidden class="luogo casella"><label class="spunta" for="incluse"><input id="incluse" type="checkbox">Dentro ci metto anche manutenzione e spese di casa</label></div>
         <div id="c-spese" hidden class="luogo"><label for="spese">Manutenzione e spese al mese, se le sai</label><div class="eu"><input id="spese" type="number" inputmode="numeric" min="0" step="10" placeholder="Le stimo io"></div></div>
-        <div><label for="mq">Metri che vorresti</label><div class="eu mq"><input id="mq" type="number" inputmode="numeric" min="10" step="5" value="55"></div></div>
+        <div><label for="mq">Metri che vorresti</label><div class="eu mq"><input id="mq" type="number" inputmode="numeric" min="10" step="5" value="80"></div></div>
         <div class="luogo" id="c-comune"><label for="comune" id="l-comune">Cerco casa a</label><input id="comune" type="text" autocomplete="off" spellcheck="false" placeholder="Comune" value="Firenze"><div id="lista" hidden></div></div>
       </div>
       <small id="da-ral" hidden></small><small id="stato" role="status">Carico i prezzi dei Comuni.</small>
@@ -86,7 +86,7 @@ h2{font-size:clamp(28px,3.4vw,40px);line-height:1.05;font-weight:800;letter-spac
 </div></header>
 
 <main><div class="in">
-  <section id="case" hidden aria-live="polite"><h2 id="t-case"></h2><div class="tris" id="tris" role="group" aria-label="Le case proposte"><div class="conto" id="conto"></div></div></section>
+  <section id="case" hidden aria-live="polite"><div class="capo"><h2 id="t-case"></h2><div class="misure" id="misure" role="group" aria-label="Metri della casa"><button type="button" data-q="40">40 m²</button><button type="button" data-q="60">60 m²</button><button type="button" data-q="80">80 m²</button><button type="button" data-q="100">100 m²</button></div></div><div class="tris" id="tris" role="group" aria-label="Le case proposte"><div class="conto" id="conto"></div></div></section>
   <details class="piu" id="piu"><summary id="t-piu">Aggiungi rata massima, tredicesima e altri dettagli</summary><div>
     <div class="campi">
       <div data-stip><label for="tetto" id="l-tetto">Rata del mutuo, al massimo</label><input id="tetto" type="number" inputmode="numeric" min="0" step="50" placeholder="Nessun limite"><small>Quanto vuoi pagare al mese, non di più.</small></div>
@@ -299,6 +299,7 @@ const GR={'Luce':'Bollette','Gas, con il riscaldamento':'Bollette','Acqua e inte
 const gruppi=v=>Object.entries(v.reduce((a,[n,x])=>{const g=GR[n]||n;a[g]=(a[g]||0)+x;return a},{}));
 function mostra(d,P){
   CASE=proposte(d,P);$('case').hidden=!CASE.length;if(!CASE.length)return;
+  for(const b of $('misure').children)b.setAttribute('aria-pressed',+b.dataset.q===num('mq'));
   scelta=Math.min(scelta,CASE.length-1);const Q=num('mq'),n=['','Una casa','Due case','Tre case'][CASE.length],ce=x=>euro(Math.round(x));
   $('t-case').textContent=CASE.length===1?(CASE[0].q>=15?'La casa che '+(due?'potete':'puoi')+' permetterti':'Per ora niente alla tua portata'):`${n} da guardare`;
   $('tris').style.setProperty('--n',CASE.length);
@@ -312,6 +313,7 @@ function mostra(d,P){
    ${scelta?`<div class="fine"><p>${esc(x.c[0])} costa circa ${euro(x.m)} al metro.${x.k!=null?' La distanza è in linea d\'aria.':''}</p><button type="button" id="vai">Cerca a ${esc(x.c[0])}</button></div>`:''}`;
   $('conto').querySelectorAll('small').forEach(e=>e.textContent=due?e.textContent.replace('Del tuo budget','Del vostro budget'):e.textContent);
   if($('vai'))$('vai').onclick=()=>{scelta=0;scegli(x.c);$('inizio').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}}
+$('misure').onclick=e=>{const b=e.target.closest('button');if(!b)return;$('mq').value=b.dataset.q;tutto()};
 $('tris').onclick=e=>{const b=e.target.closest('button[data-i]');if(!b)return;scelta=+b.dataset.i;tutto();$('tris').children[scelta]?.focus()};
 
 function tutto(){

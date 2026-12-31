@@ -29,7 +29,7 @@ with sync_playwright() as p:
     # dalla RAL: 28.000 euro sono circa 1.727 netti per 13 mensilità
     g.select_option('#modo','ral');g.fill('#ral','28000');assert '1.727' in g.inner_text('#da-ral'),g.inner_text('#da-ral')
     # le proposte stanno nel budget e hanno i metri chiesti
-    g.fill('#risparmi','40000');carte=g.locator('#tris button').all_inner_texts();assert len(carte)==3 and all('55 m' in c for c in carte[1:]),carte
+    g.fill('#risparmi','40000');carte=g.locator('#tris button').all_inner_texts();assert len(carte)==3 and all('80 m' in c for c in carte[1:]),carte
     for c in carte:assert int(re.sub(r'\D','',c.split('Servono subito')[1]))<=37000,c
     g.select_option('#modo','spesa')
     for risparmi,spesa,dentro,spese in((30000,700,0,None),(80000,700,0,None),(80000,700,1,None),(80000,900,1,150),(80000,150,1,None)):
@@ -41,6 +41,7 @@ with sync_playwright() as p:
     TOSCANA='AR FI GR LI LU MS PI PO PT SI'.split();D=json.loads((DOCS/'prezzi.json').read_text('utf-8'))
     g.reload();g.wait_for_selector('#terra:not([hidden])');assert g.input_value('#comune')=='Firenze' and 'a Firenze' in g.inner_text('#sotto'),g.inner_text('#sotto')
     assert g.locator('#province button').count()==10 and f"su {sum(c[1] in TOSCANA for c in D['comuni'])}" in g.inner_text('#t-terra')
+    g.click('#misure [data-q="60"]');assert g.input_value('#mq')=='60' and '60 m' in g.locator('#tris button').nth(1).inner_text()
     g.locator('#tris button').nth(1).click();g.click('#vai');assert g.locator('#tris button').first.get_attribute('aria-pressed')=='true' and g.inner_text('#titolo').endswith('Toscana?')
     g.click('#terra>summary')
     for r in g.locator('#regione option').all_inner_texts():

@@ -39,8 +39,9 @@ with sync_playwright() as p:
     for w in(360,1280):
         g.set_viewport_size({'width':w,'height':800});assert g.evaluate('document.documentElement.scrollWidth')<=w
     TOSCANA='AR FI GR LI LU MS PI PO PT SI'.split();D=json.loads((DOCS/'prezzi.json').read_text('utf-8'))
-    g.reload();g.wait_for_selector('#terra:not([hidden])');assert g.input_value('#comune')=='Firenze' and 'a Firenze' in g.inner_text('#sotto'),g.inner_text('#sotto')
+    g.reload();g.wait_for_selector('#terra:not([hidden])');assert g.input_value('#comune')=='Calenzano' and 'a Calenzano' in g.inner_text('#sotto'),g.inner_text('#sotto')
     assert g.locator('#province button').count()==10 and f"su {sum(c[1] in TOSCANA for c in D['comuni'])}" in g.inner_text('#t-terra')
+    assert g.locator('#giro button').count()==12 and 'Campi Bisenzio' in g.inner_text('#giro')
     g.click('#misure [data-q="60"]');assert g.input_value('#mq')=='60' and '60 m' in g.locator('#tris button').nth(1).inner_text()
     g.locator('#tris button').nth(1).click();g.click('#vai');assert g.locator('#tris button').first.get_attribute('aria-pressed')=='true' and g.inner_text('#titolo').endswith('Toscana?')
     g.click('#terra>summary')
